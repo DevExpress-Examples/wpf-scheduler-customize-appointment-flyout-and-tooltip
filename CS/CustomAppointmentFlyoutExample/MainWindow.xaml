@@ -24,7 +24,7 @@
         <DataTemplate x:Key="FlyoutTemplate">
             <dxlc:LayoutControl Width="250" MinHeight="150" IsHitTestVisible="False" Orientation="Vertical" Padding="11">
                 <StackPanel Orientation="Vertical">
-                    <Border Height="5" Margin="1,0,1,-1" Panel.ZIndex="1" VerticalAlignment="Top" Background="{Binding StatusBrush}"/>
+                    <Border Height="5" Margin="1,0,1,-1" Panel.ZIndex="1" VerticalAlignment="Top" Background="{Binding Status.Brush}"/>
                     <dxschv:DayAppointmentControl MinHeight="35"
                         Panel.ZIndex="0"
                         VerticalAlignment="Top"
